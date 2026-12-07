@@ -5,17 +5,17 @@ This project allows you to play Wordle in your terminal.
 
 ### Features
 
--Color coding similar to actual Wordle 
+- Color coding similar to actual Wordle 
 
-  -yellow = right letter, wrong position
+  - yellow = right letter, wrong position
   
-   -green = correct letter and position
+   - green = correct letter and position
   
--filtering to catch invalid guesses
+- filtering to catch invalid guesses
 
--guess counter that tells you how many guesses you have left
+- guess counter that tells you how many guesses you have left
 
--if you win, it will end the program
+- if you win, it will end the program
 
--if you lose, it tells you the word and then ends the program
+- if you lose, it tells you the word and then ends the program
 
