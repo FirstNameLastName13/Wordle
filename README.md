@@ -27,3 +27,9 @@ This project allows you to play Wordle in your terminal.
    - Needs to be able to open and run Python in Terminal
 2. That's it :D
 
+### Writing the Code
+
+Ensure `colorama` is installed and working.
+Create a program `wordle.py`:
+
+```
