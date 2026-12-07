@@ -7,9 +7,9 @@ This project allows you to play Wordle in your terminal.
 
 -Color coding similar to actual Wordle 
 
-    -yellow = right letter, wrong position
+  -yellow = right letter, wrong position
   
-    -green = correct letter and position
+  -green = correct letter and position
   
 -filtering to catch invalid guesses
 
