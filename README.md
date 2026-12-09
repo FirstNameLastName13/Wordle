@@ -56,6 +56,14 @@ This project allows you to play Wordle in your terminal.
 ### Writing the Code
 
 Ensure `colorama` is installed and working.
-Create a program `wordle.py`:
+Create a program `wordle.py`, using the code found in this repo with the same name.
+Create a file `wordle.txt`, using the file `wordle.txt` in this repo.
 
-```
+## Running the Code
+Run the code in your terminal using `python3 wordle.py`. 
+Enjoy!
+
+
+### Sources and References:
+List of words came from https://gist.github.com/slushman/34e60d6bc479ac8fc698df8c226e4264 (with a few additions)
+Inspiration came from https://codehs.com/share/id/wordle-python-4bM7n2
