@@ -6,6 +6,12 @@ This project allows you to play Wordle in your terminal.
 
 _An image of Easy Mode_
 
+
+
+https://github.com/user-attachments/assets/3f4dc352-cf99-4982-9438-75ff5b5988be
+
+
+
 ## Overview + Features
 
 - Color coding similar to actual Wordle 
