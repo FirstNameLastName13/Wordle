@@ -22,7 +22,9 @@ https://github.com/user-attachments/assets/3f4dc352-cf99-4982-9438-75ff5b5988be
 - Randomly generated word every game
   - All possible guesses and answers come from a list containing over 2300 possible words
 - Guess counter that tells you how many guesses you have left
-- Beginner, advanced, and expert modes
+- Beginner, advanced, expert modes
+- Vizzini (from Princess Bride) mode
+  - Computer says Vizzini lines to make it even more fun
 - If you win, it will end the program
 - If you lose, it tells you the word before ending the program
 - You can see previous guesses and clues
@@ -80,3 +82,6 @@ List of words came from https://gist.github.com/slushman/34e60d6bc479ac8fc698df8
 Inspiration came from https://codehs.com/share/id/wordle-python-4bM7n2
 
 Wordle rules from https://wordlyplay.com/blog/wordle-rules-explained-everything-you-need-to-know
+
+
+### If you have other mode suggestions, let me know :)
