@@ -3,6 +3,8 @@ This project allows you to play Wordle in your terminal.
 
 <img width="580" height="912" alt="image" src="https://github.com/user-attachments/assets/8315c57e-62b0-4420-b834-9dddad59bd1a" />
 
+
+
 ## Overview + Features
 
 - Color coding similar to actual Wordle 
@@ -40,10 +42,11 @@ This project allows you to play Wordle in your terminal.
   - You can use up to 6 guesses total (5 in expert mode).
   - Keep guessing to narrow down your options!
 
-### Stuff this game does not involve:
+### Stuff this game does not have
 - No timer
 - No opportunity for bonus rounds
 - No points
+- No play limits - play as much as you like!
 
 ## How to Build
 
