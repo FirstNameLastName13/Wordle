@@ -3,7 +3,7 @@ This project allows you to play Wordle in your terminal.
 
 <img width="580" height="912" alt="image" src="https://github.com/user-attachments/assets/8315c57e-62b0-4420-b834-9dddad59bd1a" />
 
-
+* An image of Easy Mode *
 
 ## Overview + Features
 
